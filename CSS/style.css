@@ -1,0 +1,165 @@
+/*start general */
+:root {
+    --orange: #f97316;
+    --light-orange: #ffedd5;
+    --red: #dc3545;
+}
+body {
+    background: linear-gradient(to bottom right, #fff7ed, #fffbeb, #fefce8);
+}
+.text-orange{
+    color: var(--orange);
+}
+.bg-orange {
+    background-color: var(--orange);
+}
+/* end general */
+
+/* start nav bar  */
+.btn-hover:hover {
+    color: var(--orange) !important;
+}
+
+.nav-icon.btn-link i {
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+/* end nav bar  */
+
+/* start main part */
+
+/* left side  */
+.recipe-image {
+    height: 600px;
+}
+.rating-badge {
+    top: 1.5rem;
+    left: 1.5rem;
+}
+.stats {
+    bottom: 1.5rem;
+    left: 1.5rem;
+    right: 1.5rem;
+}
+
+/* right side  */
+.btn-orange{
+    background-color: var(--light-orange);
+}
+.btn-orange:hover{
+    color: var(--orange) !important;
+    background-color: #FFD6A7;
+}
+.badge-easy {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+.badge-category {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+/* Time Warning  */
+.warning-alert{
+    border-left: var(--red) solid 5px;
+    background-color: #FEF2F2;
+}
+
+/* Navigations */
+.tab-button {
+  color: #6c757d;
+  border-bottom: 2px solid transparent;
+  background: none;
+  transition: all 0.3s;
+}
+.tab-button:hover {
+  color: #000000af;
+}
+.tab-button.active {
+  color: var(--orange);
+  border-bottom-color: var(--orange);
+}
+
+/* Ingredients */
+.ingredients-list {
+  background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%);
+}
+.ingredient-number {
+  width: 24px;
+  height: 24px;
+}
+
+/* Instructions */
+.step-number {
+  width: 48px;
+  height: 48px;
+}
+
+/* Nutrition */
+.nutrition-item {
+  background-color: #f8f9fa;
+}
+.bg-pink{
+  background-color: #ffb6c146;
+}
+.text-pink{
+  color: #f08080;
+}
+.nutrition-icon{
+  width: 40px;
+  height: 40px;
+}
+
+/* Chef's Tips */
+.tip-item {
+  background-color: var(--light-orange);
+  border-left: 4px solid var(--orange);
+}
+
+/* start action button  */
+.action-btn {
+  background: linear-gradient( to right, var(--orange), var(--red));  
+  transition: all 0.3s;
+}
+
+.action-btn:hover {
+  transform: scale(1.1);
+  background: linear-gradient( to right, #F54800, #E80008);
+  -webkit-transform: scale(1.1);
+  -moz-transform: scale(1.1);
+  -ms-transform: scale(1.1);
+  -o-transform: scale(1.1);
+}
+
+/* end action button  */
+/* end main part  */
+
+
+/*scrollbar customizations  */
+@media (min-width: 992px) {
+  .recipe-image {
+    height: 700px;
+  }
+  .content-right {
+    max-height: 700px;  
+  }
+  .content-right::-webkit-scrollbar{
+    width: 8px;
+  }
+  .customize-track::-webkit-scrollbar-track{
+    background-color: transparent;
+  }
+  .customize-thumb::-webkit-scrollbar-thumb {
+    background-color: var(--light-orange);
+    border-radius: 10px;
+  }
+  .tab-content{
+    max-height: 350px;
+    padding-right: 8px;
+  }
+  .tab-content::-webkit-scrollbar{
+    width: 6px;
+  }
+
+}
